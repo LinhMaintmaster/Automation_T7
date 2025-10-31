@@ -1,0 +1,1 @@
+{"uuid":"ff4c104d-b3a6-4d92-b4f7-526d59a0d1f3","name":"Day15.WorkAssert.setup","children":["8bbd8a78-4a21-4b35-9aa5-82fd4b62f580"],"description":"","befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1758947247265,"stop":1758947251824}],"afters":[],"start":1758947247264,"stop":1758947251825}

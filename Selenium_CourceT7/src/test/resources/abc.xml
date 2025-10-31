@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="My Selenium Suite">
+    <test name="Day14 Tests">
+        <classes>
+            <class name="Day14.abc"/>
+        </classes>
+    </test>
+</suite>
+
